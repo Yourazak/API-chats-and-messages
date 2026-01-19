@@ -1,0 +1,25 @@
+mode: set
+chat-api/internal/domain/chat.go:15.33,18.19 2 1
+chat-api/internal/domain/chat.go:18.19,20.3 1 1
+chat-api/internal/domain/chat.go:22.2,22.24 1 1
+chat-api/internal/domain/chat.go:22.24,24.3 1 1
+chat-api/internal/domain/chat.go:25.2,25.12 1 1
+chat-api/internal/domain/errors.go:8.41,10.2 1 0
+chat-api/internal/domain/errors.go:12.64,17.2 1 1
+chat-api/internal/domain/errors.go:24.39,26.2 1 0
+chat-api/internal/domain/errors.go:28.70,33.2 1 0
+chat-api/internal/domain/message.go:15.36,19.18 2 1
+chat-api/internal/domain/message.go:19.18,21.3 1 1
+chat-api/internal/domain/message.go:23.2,23.24 1 1
+chat-api/internal/domain/message.go:23.24,25.3 1 1
+chat-api/internal/domain/message.go:27.2,27.12 1 1
+chat-api/internal/config/config.go:19.21,30.2 1 0
+chat-api/internal/config/config.go:32.46,33.48 1 0
+chat-api/internal/config/config.go:33.48,35.3 1 0
+chat-api/internal/config/config.go:36.2,36.21 1 0
+chat-api/internal/config/config.go:39.34,41.16 2 0
+chat-api/internal/config/config.go:41.16,43.3 1 0
+chat-api/internal/config/config.go:44.2,44.13 1 0
+chat-api/pkg/logger/logger.go:11.25,21.16 5 0
+chat-api/pkg/logger/logger.go:21.16,23.3 1 0
+chat-api/pkg/logger/logger.go:24.2,28.56 2 0
